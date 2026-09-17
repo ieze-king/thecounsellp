@@ -202,7 +202,7 @@ export const teamMembers = [
     bio: "Leads the Firm's practice in telecommunications regulation, electronic commerce transactions and digital contracts.",
     colorIndex: 4,
     fullBio: [
-      "She providing clients with strategic legal advice on the evolving legal and regulatory framework governing Nigeria's telecommunications and digital economy.",
+      "She provides clients with strategic legal advice on the evolving legal and regulatory framework governing Nigeria's telecommunications and digital economy.",
       'She is an ICT and Technology Law professional with expertise in Telecommunications Law and Electronic Commerce.',
       'She holds an LL.M. in ICT Law from Nile University of Nigeria, with specialised academic and practical training in Telecommunications and Electronic Commerce law and policy.',
       'She has practical experience advising on technology-related business operations and legal frameworks, with particular competence in navigating the legal and regulatory issues affecting businesses operating within the telecommunications and digital commerce ecosystem.',
