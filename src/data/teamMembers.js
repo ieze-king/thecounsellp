@@ -248,31 +248,4 @@ export const teamMembers = [
       'Digital Transformation',
     ],
   },
-  {
-    id: 10,
-    slug: 'favour-yagazie',
-    initials: 'FY',
-    name: 'Ezenwanne Yagazie Favour',
-    role: 'Secretary',
-    bio: 'Coordinates client communications, administrative support, records management, and executive assistance.',
-    colorIndex: 2,
-    fullBio: [
-      'Ezenwanne Yagazie Favour is a highly organized and proactive administrative professional with over three years of experience in secretarial services, office administration, customer relations, and executive support.',
-      'She is currently pursuing a Bachelor of Science (B.Sc.) degree in Film Production at the Open University of Nigeria.',
-      'She has a proven track record of managing schedules, coordinating meetings, handling correspondence, maintaining records, and ensuring the smooth operation of office activities with professionalism and discretion. Proficient in Microsoft Office, Google Workspace, and other digital productivity tools, Favour is recognized for her strong communication, multitasking, and organizational skills — bringing a blend of administrative expertise, attention to detail, and commitment to excellence in supporting the Firm\'s operations and client service delivery.',
-    ],
-    education: [
-      'B.Sc. in Film Production (in progress) — Open University of Nigeria',
-    ],
-    specializations: [
-      'Secretarial Services',
-      'Office Administration',
-      'Executive Support',
-      'Customer Relations',
-      'Records Management',
-      'Schedule & Meeting Coordination',
-      'Document & Correspondence Management',
-      'Microsoft Office & Google Workspace',
-    ],
-  },
 ];
