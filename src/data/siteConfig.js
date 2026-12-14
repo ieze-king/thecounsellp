@@ -10,7 +10,7 @@ export const siteConfig = {
   contact: {
     address: 'Plot C4, Ipent VI Legislative Villa\nOpposite Prince Ebeano Supermarket\nOff Ring Road 2, Lokogoma/Gaduwa\nAbuja, Nigeria',
     phones: ['09153685046', '08138740606'],
-    emails: ['themichaelsattorneys11@yahoo.com'],
+    emails: ['info@themichaelsattorneys.com'],
     hours: 'Monday – Friday: 8:00am – 6:00pm\nSaturday: 9:00am – 1:00pm\nSunday: Closed',
   },
 
