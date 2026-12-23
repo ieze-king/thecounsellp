@@ -28,6 +28,7 @@ export const teamMembers = [
       'Corporate Advisory',
       'Legislative Drafting',
       'Dispute Resolution',
+      'Property Transactions',
     ],
   },
   {
